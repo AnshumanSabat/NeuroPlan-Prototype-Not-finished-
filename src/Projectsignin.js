@@ -83,8 +83,6 @@ export default function Projectsignin() {
               required
             />
           </div>
-
-          {/* BUTTON */}
           <button
             type="submit"
             className="btn btn-light w-100 mt-3 fw-semibold"
@@ -102,8 +100,6 @@ export default function Projectsignin() {
           </Link>
         </p>
       </div>
-
-      {/* STYLE */}
       <style>
         {`
           input::placeholder {
