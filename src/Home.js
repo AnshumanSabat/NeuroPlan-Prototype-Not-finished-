@@ -59,8 +59,6 @@ useEffect(() => {
 )}
         </div>
       </nav>
-
-      {/* HERO */}
       <section className="container text-center py-5">
         <h1 className="display-2 fw-bold mb-3">
          From Thoughts to Action
